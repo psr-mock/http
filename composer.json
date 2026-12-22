@@ -22,10 +22,10 @@
     ],
     "homepage": "https://github.com/psr-mock",
     "require": {
-        "php": "^8.2",
-        "psr-mock/http-client-implementation": "^1.0",
-        "psr-mock/http-factory-implementation": "^1.0",
-        "psr-mock/http-message-implementation": "^1.0"
+        "php": "^8.5",
+        "psr-mock/http-client-implementation": "^1.2",
+        "psr-mock/http-factory-implementation": "^1.2",
+        "psr-mock/http-message-implementation": "^1.2"
     },
     "provide": {
         "psr/http-client-implementation": "^1.0",

@@ -9,9 +9,12 @@ This suite is largely intended for inclusion in libraries like SDKs that consume
 -   [Usage](#usage)
 -   [Contributing](#contributing)
 
+> [!NOTE]
+> PSR Mock is being replaced by [psr-components](https://github.com/psr-components/psr-components). This metapackage keeps working for existing test suites; for new code, install [psr-components/all](https://github.com/psr-components/all) or the individual psr-components packages.
+
 ## Requirements
 
--   PHP 8.2+
+-   PHP 8.5+
 -   Composer 2.0+
 
 ## Installation
